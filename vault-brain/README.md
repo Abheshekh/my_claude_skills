@@ -13,7 +13,14 @@ Based on the personal vault system I've used daily since 2026-11-08, rebuilt to 
 /plugin install vault-brain@my-claude-skills
 ```
 
-Set your vault folder when asked. If you weren't asked, run `/config`, find **Vault folder · vault-brain**, set the path, then `/reload-plugins`. `/mcp` should show `vault-brain` with 7 tools.
+Then set your vault folder: `/plugin configure vault-brain@my-claude-skills` (or `/config` → **Vault folder · vault-brain**), then `/reload-plugins`. `/mcp` should show `vault-brain` with 7 tools.
+
+From a terminal, in one step:
+
+```
+claude plugin marketplace add Abheshekh/my_claude_skills
+claude plugin install vault-brain@my-claude-skills --config vault_path=/path/to/your/vault
+```
 
 Needs [uv](https://docs.astral.sh/uv/). It picks a suitable Python and installs the MCP SDK on first run.
 
