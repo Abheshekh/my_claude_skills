@@ -1,0 +1,40 @@
+{
+  "name": "vault-brain",
+  "displayName": "Vault Brain",
+  "version": "0.1.0",
+  "description": "Turn any markdown or Obsidian vault into a second brain for Claude: search, capture with a denylist, merge, wrap, review, and sync from chats and meetings.",
+  "author": {
+    "name": "Abheshekh Akula",
+    "url": "https://github.com/Abheshekh"
+  },
+  "repository": "https://github.com/Abheshekh/my_claude_skills",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "second-brain",
+    "notes",
+    "mcp",
+    "knowledge-base"
+  ],
+  "userConfig": {
+    "vault_path": {
+      "type": "directory",
+      "title": "Vault folder",
+      "description": "Folder of your markdown or Obsidian vault. Start from the plugin's template/ folder if you have none.",
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "vault-brain": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "${CLAUDE_PLUGIN_ROOT}/server/vault_brain.py"
+      ],
+      "env": {
+        "VAULT_PATH": "${user_config.vault_path}"
+      }
+    }
+  }
+}

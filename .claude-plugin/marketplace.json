@@ -1,0 +1,20 @@
+{
+  "name": "my-claude-skills",
+  "description": "Claude skills and plugins by Abheshekh Akula: vault-brain and feature-build.",
+  "owner": {
+    "name": "Abheshekh Akula",
+    "url": "https://github.com/Abheshekh"
+  },
+  "plugins": [
+    {
+      "name": "vault-brain",
+      "source": "./vault-brain",
+      "description": "Any markdown or Obsidian vault as a second brain for Claude (MCP server + 2 skills)."
+    },
+    {
+      "name": "feature-build",
+      "source": "./skills/feature-build",
+      "description": "Multi-model feature workflow: Opus plans, sized builders on Haiku/Sonnet/Opus, Haiku tests."
+    }
+  ]
+}

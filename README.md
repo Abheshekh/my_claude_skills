@@ -5,7 +5,7 @@ Claude skills I built for my own work as a data engineer, shared for anyone to u
 | Skill | What it does | Created | Updated |
 |---|---|---|---|
 | [feature-build](skills/feature-build/) | Multi-model feature workflow for Claude Code. Opus plans and sizes each task, builder subagents run on Haiku, Sonnet or Opus by size (in parallel where possible), Haiku tests, the main session verifies. | 2026-11-03 | 2026-11-14 |
-| vault-brain | Coming soon: turn any Obsidian vault into a second brain for Claude (MCP server + skills). | — | — |
+| [vault-brain](vault-brain/) | Any markdown or Obsidian vault as a second brain for Claude: search, capture with a denylist, merge into a wiki, handoffs, weekly review, sync from chats and meetings. Plugin = MCP server + 2 skills + starter vault. | 2026-12-14 | 2026-12-14 |
 
 ## Forks
 
@@ -15,6 +15,7 @@ Claude skills I built for my own work as a data engineer, shared for anyone to u
 
 ## Install a skill
 
+- **Claude Code, as a plugin:** `/plugin marketplace add Abheshekh/my_claude_skills`, then `/plugin install vault-brain@my-claude-skills` (or `feature-build@my-claude-skills`).
 - **Claude Code:** copy the skill folder into `~/.claude/skills/`.
 - **Claude app:** zip the skill folder and upload it as a custom skill (if your plan allows custom skills).
 

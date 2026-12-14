@@ -1,0 +1,3 @@
+# One term per line. Any capture or write containing a term (case-insensitive) is blocked.
+# Put names you must never store here: employer or client names, internal system names, people.
+# Lines starting with # are ignored.
